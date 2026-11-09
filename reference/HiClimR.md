@@ -800,8 +800,8 @@ y <- HiClimR(x, lon = lon, lat = lat, lonStep = 1, latStep = 1, geogMask = FALSE
 #> 
 #> Running Time:
 #>    user  system elapsed 
-#>   0.472   0.077   0.563 
-#> Time difference of 0.5627959 secs
+#>   0.342   0.032   0.375 
+#> Time difference of 0.3748968 secs
 
 ## For more examples: https://github.com/hsbadr/HiClimR#examples
 
