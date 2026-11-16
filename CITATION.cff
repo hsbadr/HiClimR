@@ -112,8 +112,7 @@ references:
   doi: 10.32614/R.manuals
   version: '>= 2.10'
 - type: software
-  title: graphics
-  abstract: 'R: A Language and Environment for Statistical Computing'
+  title: 'R: A Language and Environment for Statistical Computing'
   notes: Imports
   authors:
   - name: R Core Team
@@ -125,48 +124,7 @@ references:
   year: '2026'
   doi: 10.32614/R.manuals
 - type: software
-  title: grDevices
-  abstract: 'R: A Language and Environment for Statistical Computing'
-  notes: Imports
-  authors:
-  - name: R Core Team
-    website: https://ror.org/02zz1nj61
-  institution:
-    name: R Foundation for Statistical Computing
-    website: https://ror.org/05qewa988
-    address: Vienna, Austria
-  year: '2026'
-  doi: 10.32614/R.manuals
-- type: software
-  title: stats
-  abstract: 'R: A Language and Environment for Statistical Computing'
-  notes: Imports
-  authors:
-  - name: R Core Team
-    website: https://ror.org/02zz1nj61
-  institution:
-    name: R Foundation for Statistical Computing
-    website: https://ror.org/05qewa988
-    address: Vienna, Austria
-  year: '2026'
-  doi: 10.32614/R.manuals
-- type: software
-  title: utils
-  abstract: 'R: A Language and Environment for Statistical Computing'
-  notes: Imports
-  authors:
-  - name: R Core Team
-    website: https://ror.org/02zz1nj61
-  institution:
-    name: R Foundation for Statistical Computing
-    website: https://ror.org/05qewa988
-    address: Vienna, Austria
-  year: '2026'
-  doi: 10.32614/R.manuals
-- type: software
-  title: ncdf4
-  abstract: 'ncdf4: Interface to Unidata netCDF (Version 4 or Earlier) Format Data
-    Files'
+  title: 'ncdf4: Interface to Unidata netCDF (Version 4 or Earlier) Format Data Files'
   notes: Imports
   url: https://cirrus.ucsd.edu/~pierce/ncdf/
   repository: https://CRAN.R-project.org/package=ncdf4
@@ -175,11 +133,10 @@ references:
     given-names: David
     email: dpierce@ucsd.edu
     orcid: https://orcid.org/0000-0002-2453-9030
-  year: '2026'
+  year: '2025'
   doi: 10.32614/CRAN.package.ncdf4
 - type: software
-  title: covr
-  abstract: 'covr: Test Coverage for Packages'
+  title: 'covr: Test Coverage for Packages'
   notes: Suggests
   url: https://covr.r-lib.org
   repository: https://CRAN.R-project.org/package=covr
@@ -190,8 +147,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.covr
 - type: software
-  title: devtools
-  abstract: 'devtools: Tools to Make Developing R Packages Easier'
+  title: 'devtools: Tools to Make Developing R Packages Easier'
   notes: Suggests
   url: https://devtools.r-lib.org/
   repository: https://CRAN.R-project.org/package=devtools
@@ -209,8 +165,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.devtools
 - type: software
-  title: knitr
-  abstract: 'knitr: A General-Purpose Package for Dynamic Report Generation in R'
+  title: 'knitr: A General-Purpose Package for Dynamic Report Generation in R'
   notes: Suggests
   url: https://yihui.org/knitr/
   repository: https://CRAN.R-project.org/package=knitr
@@ -222,8 +177,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.knitr
 - type: software
-  title: rmarkdown
-  abstract: 'rmarkdown: Dynamic Documents for R'
+  title: 'rmarkdown: Dynamic Documents for R'
   notes: Suggests
   url: https://pkgs.rstudio.com/rmarkdown/
   repository: https://CRAN.R-project.org/package=rmarkdown
@@ -266,8 +220,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.rmarkdown
 - type: software
-  title: roxygen2
-  abstract: 'roxygen2: In-Line Documentation for R'
+  title: 'roxygen2: In-Line Documentation for R'
   notes: Suggests
   url: https://roxygen2.r-lib.org/
   repository: https://CRAN.R-project.org/package=roxygen2
@@ -287,8 +240,7 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.roxygen2
 - type: software
-  title: spelling
-  abstract: 'spelling: Tools for Spell Checking in R'
+  title: 'spelling: Tools for Spell Checking in R'
   notes: Suggests
   url: https://ropensci.r-universe.dev/spelling
   repository: https://CRAN.R-project.org/package=spelling
@@ -300,11 +252,10 @@ references:
   - family-names: Hester
     given-names: Jim
     email: james.hester@rstudio.com
-  year: '2026'
+  year: '2025'
   doi: 10.32614/CRAN.package.spelling
 - type: software
-  title: testthat
-  abstract: 'testthat: Unit Testing for R'
+  title: 'testthat: Unit Testing for R'
   notes: Suggests
   url: https://testthat.r-lib.org
   repository: https://CRAN.R-project.org/package=testthat
